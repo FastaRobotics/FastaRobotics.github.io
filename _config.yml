@@ -36,3 +36,10 @@ exclude:
   - Gemfile.lock
   - README.md
   - LICENSE
+
+# Every page uses the theme layout unless it sets its own (the home page sets layout: home)
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
