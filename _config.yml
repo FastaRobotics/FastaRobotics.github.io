@@ -1,12 +1,38 @@
 title: Fasta Robotics Documentation
-description: Documentation for using robots of Fasta Robotics Company
+description: Documentation for the software of FASTA Robotics
 theme: just-the-docs
 
 url: https://FastaRobotics.github.io
 
-aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
-
 logo: "/assets/images/fastalogo.jpg"
 favicon_ico: "/assets/images/favicon.ico"
 
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+
+# Diagrams in ```mermaid code blocks
+mermaid:
+  version: "10.9.0"
+
+callouts:
+  note:
+    title: Note
+    color: blue
+  tip:
+    title: Tip
+    color: green
+  warning:
+    title: Warning
+    color: yellow
+  important:
+    title: Important
+    color: red
+
+exclude:
+  - vendor/
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
